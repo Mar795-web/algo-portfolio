@@ -33,6 +33,4 @@
 <img width="569" height="475" alt="01 png" src="https://github.com/user-attachments/assets/566a0cf7-82f4-43d0-9300-032f532666e4" />
 
 
-
-
-ИИ: не использовал / использовал для ___
+ИИ: не использовала
